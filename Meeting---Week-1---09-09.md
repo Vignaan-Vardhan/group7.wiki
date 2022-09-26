@@ -1,0 +1,1 @@
+An informal meeting where technologies for the product has been discussed and also discussed about the application
