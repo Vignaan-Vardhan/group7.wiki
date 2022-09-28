@@ -31,3 +31,17 @@ Report : Vignaan
 Assignee : Amar
 
 Validation : Abhilash
+
+
+# User Story ID : 3
+## Title : Integrate with CI/CD Environment
+### Description : 
+Integrate the web application with CI/CD environment, so that you can run the tests for the web application when ever you trigger the pipeline and also make sure to run the daily runs for the application.
+
+Story Points : 2
+
+Report : Abhilash
+
+Assignee : Vignaan
+
+Validation : Amar
