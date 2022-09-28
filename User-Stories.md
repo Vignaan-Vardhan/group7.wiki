@@ -1,4 +1,4 @@
-# user story ID: 1
+# User Story ID: 1
 ## Title: Create an Account
 ### Description :
 If the user is new, he will need to create an account in the application. A user should be able to login into his account to be able to connect with his friends and access their timeline
@@ -15,7 +15,7 @@ Assignee: Abhilash
 
 Validation : Vignaan
 
-# user story ID: 2
+# User Story ID: 2
 ## Title: A user should be able to login into his account to be able to connect with his friends and access their timeline
 ### Description : 
 When the login is successful a user should be able to view the timeline. A user should be able to search for his friends timeline from the search bar 
@@ -30,17 +30,4 @@ Report : Vignaan
 
 Assignee : Amar
 
-validation : Abhilash
-
-
-
-
-
-
-#User Story : 2
-
-#Title :
-
-##Assignee : 
-
-### Reviewer
+Validation : Abhilash
