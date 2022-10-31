@@ -1,0 +1,1 @@
+Updating previously built class diagram with added features such as friend request and like, comment , share. 
