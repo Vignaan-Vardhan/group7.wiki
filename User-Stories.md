@@ -45,3 +45,55 @@ Report : Abhilash
 Assignee : Vignaan
 
 Validation : Amar
+
+
+# User Story ID: 4
+## Title: A user should be able to compose and post the status on their timeline.
+### Description : 
+When the login is successful a user should be able to view the timeline. A user should be able to post status on their timeline and other user should be able to comment on his status/post
+-Successful post on user's timeline
+-A friend should be able to view the post
+-A friend should be able to comment on the friend's post.
+
+
+Story points : 3
+
+Report : Vignaan
+
+Assignee : Amar
+
+Validation : Abhilash
+
+# User Story ID: 5
+## Title: Send and Accept Friend Requests
+### Description :
+A user should be able to go to Friends and search for available persons and send the friend request and should to be able to connect with his friends.
+- A user should go to Friends tab
+- A user should be able to search for names and send friend requests
+- Once a user is a friend, he will have the access to view his timeline
+
+
+Story points : 2
+
+Report : Amar 
+
+Assignee: Abhilash
+
+Validation : Vignaan
+
+# User Story ID: 6
+## Title: End-to-End Validation (Testing Only)
+### Description :
+One should be able to validate all the scenarios of validating the credentials, Send Friend Requests, view a friend's timeline, Comment on friend's post.
+-Validation of the login function
+-Validation of Sending Friend Requests 
+-Validating the view feature of friend's timeline
+-Validating the comment feature on friend's post
+
+Story points : 3
+
+Report : Abhilash
+
+Assignee: Vignaan
+
+Validation : Amar 
